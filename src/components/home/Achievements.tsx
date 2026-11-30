@@ -61,9 +61,7 @@ export default function Achievements() {
               {profile.certifications.map((c) => (
                 <li key={c.name}>
                   <p className="text-sm font-medium text-fg">{c.name}</p>
-                  <p className="mt-0.5 text-xs text-muted">
-                    {c.issuer} · {c.year}
-                  </p>
+                  <p className="mt-0.5 text-xs text-muted">{c.issuer}</p>
                 </li>
               ))}
             </ul>
@@ -79,7 +77,7 @@ export default function Achievements() {
               <h3 className="font-semibold text-white">By the numbers</h3>
             </div>
             <dl className="grid grid-cols-2 gap-3">
-              <Stat label="Projects shipped" value={String(projects.length)} />
+              <Stat label="Projects" value={String(projects.length)} />
               <Stat label="Deployed apps" value={String(projects.filter((p) => p.status === "live").length)} />
               <Stat label="Public repos" value={gh ? String(gh.public_repos) : "—"} />
               <Stat label="GitHub followers" value={gh ? String(gh.followers) : "—"} />

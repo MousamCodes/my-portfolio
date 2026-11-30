@@ -113,12 +113,9 @@ export default function ResumePage() {
       <Section id="certifications" title="Certifications">
         <ul className="space-y-3">
           {profile.certifications.map((c) => (
-            <li key={c.name} className="flex flex-col gap-0.5 sm:flex-row sm:items-baseline sm:justify-between">
-              <div>
-                <p className="font-medium text-white">{c.name}</p>
-                <p className="text-sm text-muted">{c.issuer}</p>
-              </div>
-              <p className="font-mono text-xs text-muted">{c.year}</p>
+            <li key={c.name}>
+              <p className="font-medium text-white">{c.name}</p>
+              <p className="text-sm text-muted">{c.issuer}</p>
             </li>
           ))}
         </ul>

@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Mousam Podder - Resume</title>
+<!--
+  Source for public/Mousam_Podder_Resume.pdf. Rebuild with:
+  chrome --headless=new --no-pdf-header-footer --print-to-pdf=public/Mousam_Podder_Resume.pdf scripts/resume/resume.html
+  Every line must be checkable against the project code. Keep it to one page.
+-->
+<style>
+  @page { size: Letter; margin: 0.4in 0.5in; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: Arial, Helvetica, sans-serif; font-size: 10.1pt; line-height: 1.24; color: #111; }
+  a { color: #0b57d0; text-decoration: none; }
+  h1 { font-size: 19pt; letter-spacing: 0.04em; text-align: center; }
+  .contact { text-align: center; margin-top: 3pt; }
+  .contact + .contact { margin-top: 1pt; }
+  h2 { font-size: 10.6pt; letter-spacing: 0.06em; text-transform: uppercase; border-bottom: 1px solid #111; padding-bottom: 1.5pt; margin: 7pt 0 3pt; }
+  p { margin: 0; }
+  .skills p { margin-bottom: 2pt; }
+  .proj { margin-bottom: 4pt; }
+  .proj-head { display: flex; justify-content: space-between; gap: 10pt; font-weight: bold; }
+  .proj-head .links { font-weight: normal; white-space: nowrap; }
+  .stack { font-style: italic; margin: 1pt 0 2pt; }
+  ul { margin-left: 13pt; }
+  li { margin-bottom: 1.2pt; }
+  .edu { display: flex; justify-content: space-between; gap: 10pt; }
+</style>
+</head>
+<body>
+  <h1>MOUSAM PODDER</h1>
+  <p class="contact">Konnagar, West Bengal &nbsp;|&nbsp; +91-7980610691 &nbsp;|&nbsp; <a href="mailto:mousampodder02@gmail.com">mousampodder02@gmail.com</a></p>
+  <p class="contact"><a href="https://www.linkedin.com/in/mousampodder">linkedin.com/in/mousampodder</a> &nbsp;|&nbsp; <a href="https://github.com/MousamCodes">github.com/MousamCodes</a> &nbsp;|&nbsp; <a href="https://my-portfolio-ten-mu-77.vercel.app">my-portfolio-ten-mu-77.vercel.app</a></p>
+
+  <h2>Career Summary</h2>
+  <p>Computer Science &amp; Engineering student specializing in AI Engineering and Full-Stack Development. Built and deployed a production-style real-time voice AI application end to end: authenticated Next.js frontend, server actions and API routes, LLM integration with schema-validated outputs, and Firestore persistence, using TypeScript, the Vercel AI SDK and Gemini. Strong foundation in Data Structures &amp; Algorithms, OOP, and DBMS; seeking an internship in Full-Stack, Backend, or AI Engineering.</p>
+
+  <h2>Technical Skills</h2>
+  <div class="skills">
+    <p><b>Languages &amp; Core Fundamentals:</b> C++, Python, JavaScript, TypeScript, Data Structures &amp; Algorithms (DSA), Object-Oriented Programming (OOP), DBMS</p>
+    <p><b>AI &amp; Machine Learning Engineering:</b> TensorFlow, Keras, Scikit-Learn, Convolutional Neural Networks (CNN), Vercel AI SDK, Gemini API, structured/schema-constrained LLM output</p>
+    <p><b>Frontend &amp; Tools:</b> React, Next.js (App Router, Server Actions), Tailwind CSS, Shadcn UI, Git, GitHub</p>
+    <p><b>Backend, Databases &amp; Cloud:</b> Node.js, Next.js API Routes, Firebase Auth &amp; Admin SDK, Cloud Firestore, REST APIs, Zod validation, Vercel</p>
+  </div>
+
+  <h2>Relevant Projects</h2>
+  <div class="proj">
+    <div class="proj-head"><span>Intervo – Real-Time Voice AI Interview Platform (April–May 2026)</span><span class="links"><a href="https://intervo-interview-ai.vercel.app">live</a> &nbsp;<a href="https://github.com/MousamCodes/Intervo-interview-ai">github</a></span></div>
+    <p class="stack">Tech Stack: Next.js 16, React, TypeScript, Vapi Web SDK, Vercel AI SDK + Gemini 2.5 Flash, Firebase Auth &amp; Firestore, Vercel</p>
+    <ul>
+      <li>Built a real-time voice interview experience on the Vapi Web SDK: an AI interviewer asks tailored questions by voice, final transcripts are captured from the call event stream, and the completed transcript is handed to a server action for scoring the moment the call ends.</li>
+      <li>Implemented an API route that generates role-, level- and tech-stack-specific question sets with Gemini 2.5 Flash via the Vercel AI SDK, validating the model's JSON output and clamping request inputs before persisting interviews to Firestore.</li>
+      <li>Designed an automated evaluation pipeline using schema-constrained generation (Zod) to score transcripts 0–100 across five categories (communication, technical knowledge, problem solving, cultural fit, confidence) with strengths, improvement areas and a final assessment stored per user.</li>
+      <li>Implemented authentication with Firebase Auth and Firebase Admin session cookies (HTTP-only, Secure, SameSite=Lax, 1-week expiry), verified with revocation checks on every request; server-only secrets (Admin private key, Gemini key) are kept in environment variables.</li>
+    </ul>
+  </div>
+  <div class="proj">
+    <div class="proj-head"><span>CNN Image Classifier – Happy vs Sad (2025, rebuilt Nov 2026)</span><span class="links"><a href="https://image-classifier-cnn-gamma.vercel.app">live</a> &nbsp;<a href="https://github.com/MousamCodes/image-classifier-cnn">github</a></span></div>
+    <p class="stack">Tech Stack: Python, TensorFlow, Keras, JavaScript</p>
+    <ul>
+      <li>Rebuilt an overfit notebook CNN as a compact 4-block network (Conv → BatchNorm → ReLU → MaxPool, global average pooling, dropout) and measured it with stratified 5-fold cross-validation: 78.8% ± 5.0 test accuracy on a 160-image dataset, up from 69.4% for the original model.</li>
+      <li>Cut the train/test gap from 29.9 to 12.4 points with augmentation, L2 weight decay, class weights and early stopping, using about a quarter of the weights; shipped a dependency-free in-browser demo whose forward pass is checked against Keras.</li>
+    </ul>
+  </div>
+
+  <h2>Education</h2>
+  <div class="edu"><span><b>B.Tech in Computer Science &amp; Engineering</b><br>Guru Nanak Institute of Technology, Sodepur</span><span>Aug 2023 – Aug 2027 (expected) &nbsp;|&nbsp; CGPA: 8.6</span></div>
+
+  <h2>Certifications</h2>
+  <ul>
+    <li>Supervised Machine Learning: Regression and Classification – Stanford Online &amp; DeepLearning.AI (Instructor: Andrew Ng)</li>
+    <li>Python for Everybody Specialization – University of Michigan (Coursera)</li>
+  </ul>
+</body>
+</html>

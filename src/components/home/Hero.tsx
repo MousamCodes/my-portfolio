@@ -77,7 +77,7 @@ export default function Hero() {
               Which project demonstrates his strongest backend skills?
             </div>
             <div className="w-fit max-w-[92%] rounded-2xl rounded-bl-sm border border-border bg-surface-2/70 px-4 py-3 text-sm leading-relaxed text-fg/90">
-              <strong className="text-white">Intervo</strong> is the strongest backend showcase: serverless FastAPI webhooks orchestrate Gemini with a rolling context window, keep the voice loop under 800ms, and persist rubric-based scores to Firestore behind HTTP-only session auth.
+              <strong className="text-white">Intervo</strong> is the strongest backend showcase: an API route generates tailored question sets with Gemini 2.5 Flash, a server action scores the transcript in five categories with Zod-validated output, and sessions use Firebase Admin HTTP-only cookies.
               <div className="mt-2 flex gap-1.5">
                 <span className="rounded-md border border-border px-1.5 py-0.5 font-mono text-[10px] text-muted">Intervo · Architecture</span>
                 <span className="rounded-md border border-border px-1.5 py-0.5 font-mono text-[10px] text-muted">Skills · Backend</span>

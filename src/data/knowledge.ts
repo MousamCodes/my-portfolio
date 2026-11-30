@@ -36,7 +36,7 @@ export function buildChunks(): Chunk[] {
     href: "/resume#certifications",
     text:
       "Certifications: " +
-      profile.certifications.map((c) => `${c.name} by ${c.issuer} (${c.year})`).join("; ") +
+      profile.certifications.map((c) => `${c.name} by ${c.issuer}`).join("; ") +
       ".",
   });
 

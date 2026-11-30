@@ -42,7 +42,7 @@ function offlineMatch(role: string): MatchResponse {
     learning: ["ml"],
     data: ["data", "analytics", "nlp"],
     analyst: ["data", "analytics"],
-    backend: ["backend", "python", "fastapi"],
+    backend: ["backend", "python", "firebase", "convex"],
     frontend: ["frontend", "react", "nextjs", "web"],
     "full-stack": ["full-stack", "fullstack", "frontend", "backend"],
     fullstack: ["full-stack", "fullstack", "frontend", "backend"],
