@@ -30,6 +30,9 @@ const suggestions = [
 
 const uid = () => Math.random().toString(36).slice(2);
 
+/** The model sometimes echoes context numbering like "[1]" or "[1, 4]"; sources are shown as chips instead. */
+const stripSourceMarkers = (text: string) => text.replace(/\s?\[\d+(?:\s*,\s*\d+)*\](?!\()/g, "");
+
 export default function AskPortfolio() {
   const [open, setOpen] = useState(false);
   const [input, setInput] = useState("");
@@ -239,7 +242,7 @@ export default function AskPortfolio() {
                               ),
                           }}
                         >
-                          {m.content}
+                          {stripSourceMarkers(m.content)}
                         </ReactMarkdown>
                         {m.sources && m.sources.length > 0 && (
                           <div className="mt-2.5 flex flex-wrap gap-1.5 border-t border-border pt-2">
